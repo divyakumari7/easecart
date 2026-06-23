@@ -59,4 +59,5 @@ dependencies {
 
     // for more icons
     implementation(libs.androidx.material.icons.extended)
+    implementation("androidx.navigation:navigation-compose:2.8.0")
 }
